@@ -23,7 +23,7 @@ navbar-links:
   About The Artist: "aboutme"
   Commissions:
     - Info: "commission-info"
-    - Samples: "sample-samples"
+    - Samples: "commission-samples"
 
 ################
 # --- Logo --- #
