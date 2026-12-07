@@ -319,6 +319,18 @@
   </li>
   {%- endif -%}
 
+  {%- if network[0] == "kofi" -%}
+  <li class="list-inline-item">
+    <a href="https://ko-fi.com/{{ network[1] }}" title="Ko-fi">
+      <span class="fa-stack fa-lg" aria-hidden="true">
+        <i class="fas fa-circle fa-stack-2x"></i>
+        <i class="fas fa-mug-hot fa-stack-1x fa-inverse"></i>
+      </span>
+      <span class="sr-only">Ko-fi</span>
+    </a>
+  </li>
+  {%- endif -%}
+
   {%- if network[0] == "medium" -%}
   <li class="list-inline-item">
     <a href="https://medium.com/@{{ network[1] }}" title="Medium">
